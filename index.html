@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TFA Signs | Best Custom Sign Company in Chicago, IL</title>
+    <meta name="description" content="TFA Signs is Chicago's top-rated custom sign company. Specializing in illuminated signs, channel letters, vehicle wraps, and storefront branding across all Chicago neighborhoods." />
+    <meta name="keywords" content="sign company chicago, custom signs chicago, vehicle wraps chicago, illuminated signs, channel letters, storefront signs, business signs chicago" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      html { scroll-behavior: smooth; }
+      body { font-family: 'Inter', sans-serif; overflow-x: hidden; margin: 0; padding: 0; }
+      
+      /* Fixed Header Offset */
+      section[id] {
+        scroll-margin-top: 80px;
+      }
+
+      .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); }
+
+      @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+      }
+
+      @keyframes floatSign {
+        0%, 100% { transform: translateY(0) rotate(-1deg); }
+        50% { transform: translateY(-10px) rotate(1deg); }
+      }
+
+      .animate-marquee { display: flex; animation: marquee 30s linear infinite; }
+      .animate-float { animation: floatSign 4s ease-in-out infinite; }
+      
+      .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+      .reveal.active { opacity: 1; transform: translateY(0); }
+
+      /* Prevent body scroll when menu is open */
+      .no-scroll { overflow: hidden; }
+
+      #root { min-height: 100vh; display: flex; flex-direction: column; background: #fff; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@19.0.0",
+    "react-dom": "https://esm.sh/react-dom@19.0.0",
+    "react-dom/client": "https://esm.sh/react-dom@19.0.0/client",
+    "@google/genai": "https://esm.sh/@google/genai@1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-50 text-gray-900">
+    <div id="root"></div>
+  </body>
+</html>

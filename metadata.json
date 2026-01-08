@@ -1,0 +1,7 @@
+{
+  "name": "TFA Sign Chicago - Premier Custom Signage",
+  "description": "Professional web application for TFA Signs, optimized for SEO and AI search visibility, featuring a custom CMS for gallery and content management, plus an AI-powered sign consultant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
